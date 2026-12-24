@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "cms-npi-registry",
+  "version": "0.1.0",
+  "description": "Search the official CMS NPPES NPI Registry (API v2.1, public, no auth) for healthcare providers: find individual clinicians (NPI-1) and organizations/clinics (NPI-2) by specialty, name, city, state, or ZIP, and look up an exact 10-digit NPI for credentials, taxonomies with license and state, practice and mailing addresses, phone, status, and the official registry URL.",
+  "author": {
+    "name": "Ryan Klopfer"
+  },
+  "keywords": [
+    "npi",
+    "nppes",
+    "cms",
+    "healthcare-providers",
+    "provider-verification",
+    "referrals",
+    "taxonomy",
+    "directory"
+  ]
+}
